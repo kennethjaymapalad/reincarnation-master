@@ -1,0 +1,6 @@
+{
+  "name": "Imagination Chamber",
+  "description": "An asynchronous, seed-based generative application that converts numerical seeds into visual hallucinations across multiple neural realms, operating in background AFK mode, with persistent memory vault systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
